@@ -109,3 +109,10 @@ Los microservicios comunmente permiten a otros componentes consumirlos mediante 
 - **Microservicios:** representan una aplicación o un conjunto de aplicaciones que se comunican entre sí mediante una interfaz de comunicación, comunmente visto en arquitecturas de sofwtare empresarial de alto nivel.
 
   Cada uno tiene sus propios beneficios y desventajas y dependerá de los atributos de calidad la arquitectura adecuada, sim embargo esto no impide que se pueda empezar con una y luego cambiar.
+
+### Patrones comunes
+
+- **SPA: Single Page Application:** Aplicación web que carga una sola página web en el navegador, permite cargar y actualizar la interfaz de usuario de forma dinámica y focalizada.
+- **BFF: Backend for Frontend:** Es una solución que permite especializar la experiencia de usuario segun la plataforma (mobile, web, etc), es a menudo una capa intermedia entre el frontend y el backend.
+- **Strangler:** Es una arquitectura que busca el desarrollo modular y progresivo a través de la creación de microservicios, generalmente se usan sub-dominios o enrutamiento para separar los microservicios y es utilizado para convertir de forma controlada una aplicacion monolitica en una arquitectura microservicios.
+- **Service Discovery:** Es un proceso que permite a los microservicios de descubrir y comunicarse con otros microservicios, es una forma de comunicación entre microservicios.
